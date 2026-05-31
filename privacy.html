@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PMO Agent Bridge Privacy Policy</title>
+    <link rel="stylesheet" href="src/feature.css">
+    <style>
+      .policy {
+        margin: 0 auto;
+        max-width: 860px;
+        padding: 72px 32px 96px;
+      }
+
+      .policy h1 {
+        font-size: clamp(42px, 8vw, 84px);
+        margin-bottom: 18px;
+      }
+
+      .policy .updated {
+        color: var(--accent);
+        font-family: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+        font-size: 13px;
+        letter-spacing: 0.12em;
+        margin-bottom: 48px;
+        text-transform: uppercase;
+      }
+
+      .policy section {
+        border-top: 1px solid var(--line);
+        padding: 28px 0;
+      }
+
+      .policy h2 {
+        font-size: 28px;
+        margin-bottom: 14px;
+      }
+
+      .policy p,
+      .policy li {
+        color: var(--muted);
+        font-size: 17px;
+        line-height: 1.8;
+      }
+
+      .policy ul {
+        margin: 0;
+        padding-left: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="policy">
+      <p class="eyebrow">Privacy Policy</p>
+      <h1>PMO Agent Bridge</h1>
+      <p class="updated">Last updated: May 31, 2026</p>
+
+      <section>
+        <h2>Overview</h2>
+        <p>
+          PMO Agent Bridge is a Chrome extension that helps users send Kuaishou internal document context to their own MyFlicker PMO AI Skill workflow after the user clicks an extension action.
+        </p>
+      </section>
+
+      <section>
+        <h2>Data handled by the extension</h2>
+        <ul>
+          <li>The current supported document URL and page title.</li>
+          <li>Text explicitly selected by the user on a supported document page.</li>
+          <li>Nearby document context needed to complete the selected user action.</li>
+          <li>Follow-up questions manually entered by the user.</li>
+          <li>Local extension settings, such as model preference, skill name, auto-send preference, and floating button position.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>How data is used</h2>
+        <p>
+          The extension uses the data above only to generate prompts for the user-facing actions shown in the extension interface, such as document ingestion, selected-text explanation, and follow-up questions. The generated prompt is sent to the user's own MyFlicker session only after the user clicks an extension action.
+        </p>
+      </section>
+
+      <section>
+        <h2>Storage</h2>
+        <p>
+          User preferences are stored with Chrome extension storage. Document selection data is temporary and used only to complete the active user-triggered workflow.
+        </p>
+      </section>
+
+      <section>
+        <h2>Data sharing</h2>
+        <p>
+          PMO Agent Bridge does not sell user data, use data for advertising, or share user data with unrelated third parties. The extension only sends user-triggered prompt content to MyFlicker for the requested workflow.
+        </p>
+      </section>
+
+      <section>
+        <h2>Remote code</h2>
+        <p>
+          The extension does not load or execute remote code. All JavaScript, CSS, and image assets used by the extension are bundled with the published extension package.
+        </p>
+      </section>
+
+      <section>
+        <h2>Chrome Web Store Limited Use</h2>
+        <p>
+          The use of information received from Chrome APIs will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements.
+        </p>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <p>
+          For privacy questions, contact the PMO Agent Bridge maintainer through the internal team support channel.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
